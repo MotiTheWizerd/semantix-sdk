@@ -19,3 +19,12 @@ class Message:
     def to_gemini(self) -> dict:
         role = "model" if self.role == "assistant" else self.role
         return {"role": role, "parts": [{"text": self.content}]}
+
+    def to_mistral(self):
+        from mistralai.models import UserMessage, AssistantMessage, SystemMessage
+        if self.role == "system":
+            return SystemMessage(content=self.content)
+        elif self.role == "user":
+            return UserMessage(content=self.content)
+        else:
+            return AssistantMessage(content=self.content)

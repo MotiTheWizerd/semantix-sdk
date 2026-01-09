@@ -38,7 +38,7 @@ def render_sidebar() -> Settings:
 
         provider = st.selectbox(
             "Provider",
-            ["GLM", "Gemini"],
+            ["GLM", "Gemini", "Mistral"],
             index=0,
             key="provider_select"
         )
