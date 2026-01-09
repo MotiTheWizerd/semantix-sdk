@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cat:*)",
+      "Bash(wc:*)",
+      "Bash(poetry add:*)",
+      "Bash(ren \"semantix-sdk\" \"semantix_sdk\")",
+      "Bash(powershell -Command \"Rename-Item -Path ''c:/projects/glm-api/src/semantix-sdk'' -NewName ''semantix_sdk''\")",
+      "Bash(python -c \"import sys; sys.path.insert\\(0, ''c:/projects/glm-api/src/semantix-sdk''\\); from GLM import Client, Config; print\\(''Import OK''\\)\")",
+      "Bash(pip install:*)",
+      "Bash(poetry install:*)",
+      "Bash(poetry run python -c \"import sys; sys.path.insert\\(0, ''c:/projects/glm-api/src/semantix-sdk''\\); from GLM import Client, Config; print\\(''Import OK''\\)\")",
+      "Bash(poetry run python:*)",
+      "Bash(python test_vision.py:*)",
+      "Bash(.venvScriptspip install audio-recorder-streamlit)",
+      "Bash(.venvScriptspip.exe install audio-recorder-streamlit)",
+      "Bash(.venv/Scripts/pip.exe install:*)",
+      "Bash(python:*)",
+      "Bash(dir /b c:projectsglm-api)"
+    ]
+  }
+}

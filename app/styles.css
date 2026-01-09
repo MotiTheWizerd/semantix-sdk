@@ -1,0 +1,93 @@
+/* Main container */
+.main .block-container {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+}
+
+/* Chat messages */
+.user-message {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 1rem 1.5rem;
+    border-radius: 20px 20px 5px 20px;
+    margin: 0.5rem 0;
+    max-width: 80%;
+    margin-left: auto;
+    box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+}
+
+.ai-message {
+    background: linear-gradient(135deg, #f5f7fa 0%, #e4e8ec 100%);
+    color: #1a1a2e;
+    padding: 1rem 1.5rem;
+    border-radius: 20px 20px 20px 5px;
+    margin: 0.5rem 0;
+    max-width: 80%;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.thinking-message {
+    background: linear-gradient(135deg, #fff3cd 0%, #ffeeba 100%);
+    color: #856404;
+    padding: 0.75rem 1rem;
+    border-radius: 10px;
+    margin: 0.5rem 0;
+    font-style: italic;
+    font-size: 0.9rem;
+    border-left: 4px solid #ffc107;
+}
+
+/* Header */
+.main-header {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 1.5rem;
+    border-radius: 15px;
+    margin-bottom: 2rem;
+    text-align: center;
+    box-shadow: 0 4px 20px rgba(102, 126, 234, 0.4);
+}
+
+.main-header h1 {
+    margin: 0;
+    font-size: 2rem;
+}
+
+.main-header p {
+    margin: 0.5rem 0 0 0;
+    opacity: 0.9;
+}
+
+/* Divider */
+.custom-divider {
+    height: 2px;
+    background: linear-gradient(90deg, transparent, #667eea, transparent);
+    margin: 1.5rem 0;
+}
+
+/* Sidebar dropdown styling */
+[data-testid="stSidebar"] [data-baseweb="select"] > div {
+    border: 1px solid #ddd;
+    font-size: 0.85rem;
+}
+
+/* Smaller label text in sidebar */
+[data-testid="stSidebar"] .stSelectbox label {
+    font-size: 0.85rem;
+}
+
+[data-testid="stSidebar"] [data-baseweb="popover"] {
+    background-color: white;
+}
+
+[data-testid="stSidebar"] [data-baseweb="menu"] {
+    background-color: white;
+}
+
+[data-testid="stSidebar"] [role="option"] {
+    background-color: white;
+}
+
+[data-testid="stSidebar"] [role="option"]:hover {
+    background-color: #f0f0f0;
+}
